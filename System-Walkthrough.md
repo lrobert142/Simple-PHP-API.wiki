@@ -24,7 +24,7 @@ This file includes local files needed to run the routes and associated handlers.
 **Important:** Exceptions are used to short-circuit the handling of routes, meaning that if anything throws an exception, further processing will be halted and the route will immediately evacuate with an error response (as opposed to having to continually check for errors in each method down the chain)
 - This also means exceptions should be 'handled' by wrapping each exception in context-specific information and then re-throwing them
 
-# `<spec_file>`
+# <spec_file>
 
 Before each route is actually handled, it must pass a specification check (spec for short) to ensure all params are provided and contain valid values. If a spec fails, an exception will be raised and further processing will be halted.
 Specs are optional but highly encouraged to avoid unexpected exceptions and/or having to check for data further down the handler chain
